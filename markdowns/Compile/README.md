@@ -40,3 +40,11 @@ The repo's own build is a small, target-based CMake project. [02_modern_cmake.md
 - [C notes](../C/README.md): types, pointers, memory, structs, and undefined behavior.
 - [C++ notes](../CXX/README.md): RAII, smart pointers, concurrency, containers, OOP and design patterns.
 - [Memory notes](../Memory/README.md): stack, heap, object lifetime, and sanitizer demos.
+
+## Migrated C/C++ staging coverage
+
+The former staging guide for compilation, static and shared libraries,
+Makefiles, and linker diagnostics is integrated into the topics above,
+especially [00_compile_and_linkage.md](00_compile_and_linkage.md),
+[01_gcc_gxx_cmake_basics.md](01_gcc_gxx_cmake_basics.md), and
+[02_modern_cmake.md](02_modern_cmake.md).
