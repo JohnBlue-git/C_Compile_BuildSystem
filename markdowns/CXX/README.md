@@ -25,6 +25,19 @@ design. The C language, the shared memory model, and the build toolchain are in
 For a guided path, start with **00 → [Memory](../Memory/README.md) → 01 → 03 → 02 → 07 → 08 → 04 → 05 → 06**.
 Use 09 and 10 as topic references. For linkage and the build pipeline, read [Compile](../Compile/README.md).
 
+## Migrated C/C++ staging coverage
+
+The former knowledge-base staging guides for core language, modern standards,
+concurrency, synchronization, and C++ I/O are integrated into these existing
+topics:
+
+| Former staging area | Integrated coverage |
+|---|---|
+| Core language and `const`/containers/OOP/exceptions | [00 core fundamentals](00_core_fundamentals.md), [07 STL containers](07_stl_containers.md), [08 OOP](08_oop_solid_and_design_patterns.md), [05 casts and exceptions](05_casts_and_exceptions.md) |
+| Modern C++ standards | [06 language evolution](06_language_evolution_11_to_20.md) |
+| Concurrency and synchronization | [02 concurrency](02_concurrency.md) |
+| C and C++ file I/O | [09 streams and file I/O](09_streams_and_file_io.md) |
+
 ## Examples
 
 Run any example with `make run EX=<target>` from the repository root. Run all of them with
